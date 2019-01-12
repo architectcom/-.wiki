@@ -15,6 +15,17 @@
 > bash Anaconda3-2018.12-Linux-x86_64.sh 
 
 > source ~/.bashrc
+
 > conda list
+
+> conda install --name ai-env numpy
+
+> conda install --name ai-env shapely
+
+> conda install --name ai-env tensorflow
+
+> conda install --name ai-env opencv
+
+11. sudo snap install pycharm-community --classic
 
 
