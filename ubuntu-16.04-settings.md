@@ -27,5 +27,5 @@
 > conda install --name ai-env opencv
 
 11. sudo snap install pycharm-community --classic
-
+12. sudo apt-get install filezilla
 
