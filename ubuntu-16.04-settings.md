@@ -1,0 +1,4 @@
+1. sudo apt-get install libqtwebkit4
+2. [install sogoupinyin(搜狗拼音)reference](http://www.linuxdiyf.com/linux/22075.html)
+3. sudo apt-get install meld 
+4. [install sublimtext](http://tipsonubuntu.com/2017/05/30/install-sublime-text-3-ubuntu-16-04-official-way/)
