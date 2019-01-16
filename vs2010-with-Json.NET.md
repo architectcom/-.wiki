@@ -5,7 +5,7 @@ you must install lower version of Newtonsoft.Json.
 3. "Install-Package Newtonsoft.Json YOUR_PROJECT_NAME 6.0.3"
 
 
-```ruby
+```bash
 require 'redcarpet'
 markdown = Redcarpet.new("Hello World!")
 puts markdown.to_html
