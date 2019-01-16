@@ -1,0 +1,1 @@
+install nuget, open nuget's "command line Terminal", then "Install-Package Newtonsoft.Json <your project name> 6.0.3"
