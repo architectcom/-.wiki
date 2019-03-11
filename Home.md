@@ -3,7 +3,9 @@
 
 # python
 [python C++ with boost.python](https://www.boost.org/doc/libs/1_68_0/libs/python/doc/html/tutorial/index.html)
-[python C++ with boost.python](https://blog.conan.io/2016/04/12/Extending-python-with-C-or-C++-with-pybind11.html)
+
+[python C++ with pybind11](https://blog.conan.io/2016/04/12/Extending-python-with-C-or-C++-with-pybind11.html)
+
 可能pybind11更简单一些。
 
 # AutoCAD .NET C#
