@@ -2,7 +2,7 @@
 [ubuntu 16.04 setting](ubuntu-16.04-settings)
 
 # python
-[python C++ with boost.python](https://www.boost.org/doc/libs/1_68_0/libs/python/doc/html/tutorial/index.html)
+[pybind11 in Ubuntu and Windows](https://www.jianshu.com/p/9619f8f02891)
 
 [python C++ with pybind11](windows-anaconda-python3-pybind11-cpp-bind)
 
