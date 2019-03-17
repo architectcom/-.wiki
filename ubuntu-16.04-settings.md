@@ -26,6 +26,9 @@
 
 > conda install --name ai-env opencv
 
+
+to use this python env, command-line : source activate my_env
+
 11. sudo snap install pycharm-community --classic
 12. sudo apt-get install filezilla
 13. [ruby on rails](https://gorails.com/setup/ubuntu/16.04)
