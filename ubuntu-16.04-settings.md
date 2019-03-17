@@ -27,7 +27,9 @@
 > conda install --name ai-env opencv
 
 
-to use this python env, command-line : source activate my_env
+to use this python env, command-line : 
+
+> source activate ai-env
 
 11. sudo snap install pycharm-community --classic
 12. sudo apt-get install filezilla
