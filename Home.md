@@ -13,4 +13,6 @@
 # C++
 [c11 tutorial](https://thispointer.com/c11-tutorial/)
 
+[opengl offscreen software rendering on a server](https://blog.sigsegowl.xyz/opengl-offscreen-software-rendering-on-a-server/)
+
 # js
