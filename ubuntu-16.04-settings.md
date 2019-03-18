@@ -24,12 +24,12 @@
 
 > conda install --name ai-env tensorflow
 
-> conda install --name ai-env opencv
+> conda install --name ai_env opencv
 
 
 to use this python env, command-line : 
 
-> source activate ai-env
+> source activate ai_env
 
 11. sudo snap install pycharm-community --classic
 12. sudo apt-get install filezilla
