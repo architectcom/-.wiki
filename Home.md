@@ -1,6 +1,6 @@
 # linux
 [ubuntu 16.04 setting](ubuntu-16.04-settings)
-
+[centos7 settings](centos7-settings)
 # python
 [python C++ module by pybind11 in Ubuntu and Windows](https://www.jianshu.com/p/9619f8f02891)
 
