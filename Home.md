@@ -5,6 +5,7 @@
 
 # python
 [python C++ module by pybind11 in Ubuntu and Windows](https://www.jianshu.com/p/9619f8f02891)
+[anaconda should install](anaconda-should-install)
 
 # AutoCAD .NET C#
 [vs2010 AutoCAD 2014 debug setting](vs2010-AutoCAD-2014-debug-setting)
