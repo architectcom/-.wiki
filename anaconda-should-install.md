@@ -8,4 +8,4 @@ sqlparse
 
 
 
-qrcode
+qrcode : pip install qrcode
