@@ -21,8 +21,15 @@
 
 # OpenCascade install compile
 ## OpenCascade install compile on windows 10
+- reference page https://blog.csdn.net/qq_38689346/article/details/102946913
+- download opencascade-7.6.0-vc14-64.exe in https://dev.opencascade.org/release
+- open "Developer Command Prompt for VS 2017"
+- drop "C:\OpenCASCADE-7.6.0-vc14-64\opencascade-7.6.0\msvc.bat" to prompt windows, and "return key"
+- compile debug and release
 
-vs2019 -> solution -> project -> mouse right cilck -> Properties ->  release -> Configuration Properties -> linker -> gerneral -> additioal lib dir ->
+## set my project
+
+- vs2019 -> solution -> project -> mouse right cilck -> Properties ->  release -> Configuration Properties -> linker -> gerneral -> additioal lib dir ->
 C:\OpenCASCADE-7.6.0-vc14-64\opencascade-7.6.0\win64\vc14\libd change to C:\OpenCASCADE-7.6.0-vc14-64\opencascade-7.6.0\win64\vc14\lib 
 
-vs2019 -> solution -> project -> mouse right cilck -> Properties ->  release -> Configuration Properties -> debug -> enviroment -> PATH=C:\OpenCASCADE-7.6.0-vc14-64\opencascade-7.6.0\win64\vc14\bin;C:\OpenCASCADE-7.6.0-vc14-64\openvr-1.14.15-64\bin\win64;C:\OpenCASCADE-7.6.0-vc14-64\freeimage-3.17.0-vc14-64\bin;C:\OpenCASCADE-7.6.0-vc14-64\ffmpeg-3.3.4-64\bin;QT_QPA_PLATFORM_PLUGIN_PATH=%QTDIR%\plugins\platforms\;$(Path)
+- vs2019 -> solution -> project -> mouse right cilck -> Properties ->  release -> Configuration Properties -> debug -> enviroment -> PATH=C:\OpenCASCADE-7.6.0-vc14-64\opencascade-7.6.0\win64\vc14\bin;C:\OpenCASCADE-7.6.0-vc14-64\openvr-1.14.15-64\bin\win64;C:\OpenCASCADE-7.6.0-vc14-64\freeimage-3.17.0-vc14-64\bin;C:\OpenCASCADE-7.6.0-vc14-64\ffmpeg-3.3.4-64\bin;QT_QPA_PLATFORM_PLUGIN_PATH=%QTDIR%\plugins\platforms\;$(Path)
