@@ -2,7 +2,11 @@
 sudo apt-get install putty
 ```
 
-click icon and run. nothing happen. run it on the terminal, get some error message about "font". then do some setting in putty's GUI:
+click icon and run. nothing happen. run it on the terminal, get some error message about "font". 
+
+**"unable to load font "server:fixed"**
+
+then do some setting in putty's GUI:
 
  - session -> "ONE SESSION" -> load
 
@@ -11,3 +15,5 @@ click icon and run. nothing happen. run it on the terminal, get some error messa
  - windows -> fonts -> font used for ordinary text -> change... -> select one font that can preview
 
  - session -> save
+
+OK!
