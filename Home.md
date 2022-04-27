@@ -1,6 +1,8 @@
 # linux
 [ubuntu 16.04 setting](ubuntu-16.04-settings)
 
+[ubuntu 22.04 install putty](ubuntu-22.04-install-putty)
+
 [centos7 settings](centos7-settings)
 
 # python
