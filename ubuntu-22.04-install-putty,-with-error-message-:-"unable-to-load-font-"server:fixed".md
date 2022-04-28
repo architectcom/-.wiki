@@ -12,7 +12,7 @@ then do some setting in putty's GUI:
 
  - connection -> SSH -> X11 -> Enable X11 forwarding
 
- - windows -> fonts -> font used for ordinary text -> change... -> select one font that can preview
+ - windows -> fonts -> font used for ordinary text -> change... -> select one font that **can preview**
 
  - session -> save
 
